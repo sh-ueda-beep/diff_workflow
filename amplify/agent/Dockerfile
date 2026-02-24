@@ -5,7 +5,7 @@ WORKDIR /app
 COPY package.json ./
 RUN npm install
 
-COPY app.ts ./
+COPY *.ts ./
 
 EXPOSE 8080
 

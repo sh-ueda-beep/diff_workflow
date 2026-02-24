@@ -29,6 +29,12 @@
             },
             "disabled": false,
             "autoApprove": []
+        },
+        "drawio": {
+            "command": "npx",
+            "args": [
+                "@drawio/mcp"
+            ]
         }
     }
 }

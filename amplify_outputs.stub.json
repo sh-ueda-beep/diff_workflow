@@ -1,4 +1,7 @@
 {
   "version": "1.4",
-  "custom": {}
+  "custom": {
+    "agentRuntimeArn": "",
+    "imageCompareApiUrl": "http://localhost:4111"
+  }
 }

@@ -1,4 +1,3 @@
-// 必要なパッケージをインポート
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { Amplify } from "aws-amplify";

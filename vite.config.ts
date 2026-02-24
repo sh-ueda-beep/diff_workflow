@@ -11,11 +11,14 @@ const useStub = !existsSync(resolve('amplify_outputs.json'))
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
-    alias: useStub
-      ? {
-          '../amplify_outputs.json': resolve('amplify_outputs.stub.json'),
-          '../../../amplify_outputs.json': resolve('amplify_outputs.stub.json'),
-        }
-      : {}
-  }
+    alias: {
+      '@': resolve(__dirname, 'src'),
+      ...(useStub
+        ? {
+            '../amplify_outputs.json': resolve('amplify_outputs.stub.json'),
+            '../../../amplify_outputs.json': resolve('amplify_outputs.stub.json'),
+          }
+        : {}),
+    },
+  },
 })

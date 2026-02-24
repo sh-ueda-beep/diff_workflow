@@ -3,12 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "overrides": {
-    "@aws-sdk/client-cloudformation": "3.936.0"
-  },
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "test -f amplify_outputs.json || cp amplify_outputs.stub.json amplify_outputs.json; tsc && vite build",
     "preview": "vite preview",
     "dev:agent": "tsx watch amplify/agent/app.ts"
   },
@@ -20,15 +17,20 @@
     "ai": "^6.0.97",
     "aws-amplify": "^6.6.6",
     "bedrock-agentcore": "^0.2.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.469.0",
+    "radix-ui": "^1.4.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-markdown": "^10.1.0"
+    "tailwind-merge": "^3.0.2"
   },
   "devDependencies": {
     "@aws-amplify/backend": "^1.5.0",
     "@aws-amplify/backend-cli": "^1.2.9",
     "@aws-cdk/aws-bedrock-agentcore-alpha": "^2.233.0-alpha.0",
     "@tailwindcss/vite": "^4.2.0",
+    "@types/pngjs": "^6.0.5",
     "@types/react": "^18.2.66",
     "@types/react-dom": "^18.2.22",
     "@vitejs/plugin-react": "^4.2.1",
@@ -38,8 +40,12 @@
     "constructs": "^10.3.0",
     "deploy-time-build": "^0.4.5",
     "esbuild": "^0.20.2",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "sharp": "^0.34.5",
     "tailwindcss": "^4.2.0",
     "tsx": "^4.7.2",
+    "tw-animate-css": "^1.3.4",
     "typescript": "^5.4.5",
     "vite": "^5.4.10"
   }

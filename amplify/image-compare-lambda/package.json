@@ -1,0 +1,12 @@
+{
+  "name": "image-compare-lambda",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.0"
+  }
+}
