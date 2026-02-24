@@ -1,0 +1,1638 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "cgwvs",
+      "x": 0,
+      "y": 0,
+      "name": "Image Compare Workflow",
+      "clip": true,
+      "width": 1200,
+      "fill": "$--bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "TjQhf",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 72,
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "$--border"
+          },
+          "gap": 16,
+          "padding": [
+            0,
+            48
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "jUMbJ",
+              "name": "Back Button",
+              "width": 40,
+              "height": 40,
+              "cornerRadius": "$--radius-sm",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1.5,
+                "fill": "$--border"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "D83LK",
+                  "name": "backIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "arrow-left",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-primary"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "21GeH",
+              "name": "titleText",
+              "fill": "$--text-primary",
+              "content": "画像比較ワークフロー",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "vaNNk",
+              "name": "spacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "Jtc7T",
+              "name": "Help",
+              "width": 40,
+              "height": 40,
+              "cornerRadius": 20,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1.5,
+                "fill": "$--border"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "8FXs8",
+                  "name": "helpIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "info",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-tertiary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "YBZTp",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 48,
+          "children": [
+            {
+              "type": "frame",
+              "id": "MZMWS",
+              "name": "Step Indicator",
+              "width": "fill_container",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EfQ2K",
+                  "name": "step1Circle",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "$--accent",
+                  "cornerRadius": 14,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "w1ec8",
+                      "name": "step1Num",
+                      "fill": "$--text-on-accent",
+                      "content": "1",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "AJihS",
+                  "name": "step1Label",
+                  "fill": "$--accent",
+                  "content": "画像をアップロード",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "F95wN",
+                  "name": "stepLine",
+                  "width": "fill_container",
+                  "height": 2,
+                  "fill": "$--border"
+                },
+                {
+                  "type": "frame",
+                  "id": "qsInE",
+                  "name": "step2Circle",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "$--border-light",
+                  "cornerRadius": 14,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QVTLQ",
+                      "name": "step2Num",
+                      "fill": "$--text-tertiary",
+                      "content": "2",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "KNci9",
+                  "name": "step2Label",
+                  "fill": "$--text-tertiary",
+                  "content": "比較実行",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "WOZyp",
+                  "name": "stepLine2",
+                  "width": "fill_container",
+                  "height": 2,
+                  "fill": "$--border"
+                },
+                {
+                  "type": "frame",
+                  "id": "kfW8j",
+                  "name": "step3Circle",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "$--border-light",
+                  "cornerRadius": 14,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WqA25",
+                      "name": "step3Num",
+                      "fill": "$--text-tertiary",
+                      "content": "3",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "TAaAR",
+                  "name": "step3Label",
+                  "fill": "$--text-tertiary",
+                  "content": "結果確認",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TcccW",
+              "name": "Upload Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jqxGf",
+                  "name": "Source Card",
+                  "clip": true,
+                  "width": "fill_container",
+                  "cornerRadius": "$--radius-lg",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r0gGr",
+                      "name": "Card1 Header",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--bg-surface",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "i0xmp",
+                          "name": "card1Icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "file-image",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "6iiWi",
+                          "name": "card1Title",
+                          "fill": "$--text-primary",
+                          "content": "比較元",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "8QWg1",
+                          "name": "card1Badge",
+                          "fill": "$--accent-light",
+                          "cornerRadius": 100,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "W8D6y",
+                              "name": "card1BadgeText",
+                              "fill": "$--accent",
+                              "content": "Source",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "b7ZG6",
+                      "name": "Card1 Body",
+                      "width": "fill_container",
+                      "height": 280,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qlxrD",
+                          "name": "Drop Icon Wrapper",
+                          "width": 64,
+                          "height": 64,
+                          "fill": "$--bg-surface",
+                          "cornerRadius": 32,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "zGVLC",
+                              "name": "card1UpIcon",
+                              "width": 28,
+                              "height": 28,
+                              "iconFontName": "upload",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-tertiary"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "aVgRg",
+                          "name": "card1DropText",
+                          "fill": "$--text-secondary",
+                          "content": "クリックして画像を選択",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yiUOu",
+                          "name": "card1SubText",
+                          "fill": "$--text-tertiary",
+                          "content": "またはドラッグ＆ドロップ",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PgzXo",
+                          "name": "card1Format",
+                          "fill": "$--text-tertiary",
+                          "content": "PNG, JPEG, BMP",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KsEZ3",
+                  "name": "Target Card",
+                  "clip": true,
+                  "width": "fill_container",
+                  "cornerRadius": "$--radius-lg",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GzHDE",
+                      "name": "Card2 Header",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--bg-surface",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "tuYEm",
+                          "name": "card2Icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "file-image",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZbJYj",
+                          "name": "card2Title",
+                          "fill": "$--text-primary",
+                          "content": "比較先",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ohDNo",
+                          "name": "card2Badge",
+                          "fill": "$--accent-light",
+                          "cornerRadius": 100,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kwInu",
+                              "name": "card2BadgeText",
+                              "fill": "$--accent",
+                              "content": "Target",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U0Jty",
+                      "name": "Card2 Body",
+                      "width": "fill_container",
+                      "height": 280,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "HcOBx",
+                          "name": "Drop Icon Wrapper 2",
+                          "width": 64,
+                          "height": 64,
+                          "fill": "$--bg-surface",
+                          "cornerRadius": 32,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "xgXCu",
+                              "name": "card2UpIcon",
+                              "width": 28,
+                              "height": 28,
+                              "iconFontName": "upload",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-tertiary"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Be13b",
+                          "name": "card2DropText",
+                          "fill": "$--text-secondary",
+                          "content": "クリックして画像を選択",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ddijH",
+                          "name": "card2SubText",
+                          "fill": "$--text-tertiary",
+                          "content": "またはドラッグ＆ドロップ",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oHyCT",
+                          "name": "card2Format",
+                          "fill": "$--text-tertiary",
+                          "content": "PNG, JPEG, BMP",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "527S0",
+              "name": "Settings Row",
+              "width": "fill_container",
+              "gap": 16,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ysWlq",
+                  "name": "Settings Left",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rY4H4",
+                      "name": "settingsLabel",
+                      "fill": "$--text-secondary",
+                      "content": "比較モード:",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kpDxI",
+                      "name": "Segment Control",
+                      "height": 40,
+                      "cornerRadius": "$--radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "$--border"
+                      },
+                      "gap": 4,
+                      "padding": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gmqgf",
+                          "name": "segActive",
+                          "height": "fill_container",
+                          "fill": "$--accent",
+                          "cornerRadius": "$--radius-sm",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "352yw",
+                              "name": "segActiveText",
+                              "fill": "$--text-on-accent",
+                              "content": "差分検出",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Coa72",
+                          "name": "segInactive1",
+                          "height": "fill_container",
+                          "cornerRadius": "$--radius-sm",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SaNA0",
+                              "name": "segInactive1Text",
+                              "fill": "$--text-secondary",
+                              "content": "オーバーレイ",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aIuIq",
+                          "name": "segInactive2",
+                          "height": "fill_container",
+                          "cornerRadius": "$--radius-sm",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zANkW",
+                              "name": "segInactive2Text",
+                              "fill": "$--text-secondary",
+                              "content": "並列表示",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xlnMT",
+                  "name": "Settings Right",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BrOMY",
+                      "name": "threshLabel",
+                      "fill": "$--text-secondary",
+                      "content": "閾値:",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XCgml",
+                      "name": "threshInput",
+                      "width": 80,
+                      "height": 40,
+                      "cornerRadius": "$--radius-sm",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "$--border"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2gRkq",
+                          "name": "threshVal",
+                          "fill": "$--text-primary",
+                          "content": "30",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qymLw",
+              "name": "Button Row",
+              "width": "fill_container",
+              "gap": 16,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bvPBE",
+                  "name": "Compare Button",
+                  "height": 52,
+                  "fill": "$--accent",
+                  "cornerRadius": "$--radius-md",
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "RXn8e",
+                      "name": "compareBtnIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "scan",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-on-accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6hzGq",
+                      "name": "compareBtnText",
+                      "fill": "$--text-on-accent",
+                      "content": "比較を実行",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2IeFT",
+                  "name": "Reset Button",
+                  "height": 52,
+                  "cornerRadius": "$--radius-md",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "$--border"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    32
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "NY8V4",
+                      "name": "resetBtnIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "refresh-cw",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MlOgH",
+                      "name": "resetBtnText",
+                      "fill": "$--text-secondary",
+                      "content": "リセット",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UHVoS",
+              "name": "Divider",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UsQhm",
+                  "name": "divLine1",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$--border"
+                },
+                {
+                  "type": "text",
+                  "id": "qZRng",
+                  "name": "divText",
+                  "fill": "$--text-tertiary",
+                  "content": "比較結果",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "QXa4m",
+                  "name": "divLine2",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$--border"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oLKb5",
+              "name": "Results Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YhJq0",
+                  "name": "Diff Card",
+                  "clip": true,
+                  "width": "fill_container",
+                  "cornerRadius": "$--radius-lg",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "7hsjf",
+                      "name": "Diff Header",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--bg-surface",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "In6bg",
+                          "name": "diffIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "layers",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XmIHo",
+                          "name": "diffTitle",
+                          "fill": "$--text-primary",
+                          "content": "差分画像 (OpenCV)",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "a6ydw",
+                          "name": "diffSpacer",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uWSx5",
+                          "name": "diffBadge",
+                          "fill": "#FEF2F2",
+                          "cornerRadius": 100,
+                          "gap": 4,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nvuF1",
+                              "name": "diffBadgeDot",
+                              "width": 6,
+                              "height": 6,
+                              "fill": "$--error",
+                              "cornerRadius": 3
+                            },
+                            {
+                              "type": "text",
+                              "id": "pFu3A",
+                              "name": "diffBadgeText",
+                              "fill": "$--error",
+                              "content": "12箇所検出",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7lzaF",
+                      "name": "Diff Body",
+                      "width": "fill_container",
+                      "height": 320,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "8LDPP",
+                          "name": "Diff Image",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F0F0F5",
+                          "cornerRadius": "$--radius-sm",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "QNv6K",
+                              "name": "diffImgIcon",
+                              "width": 40,
+                              "height": 40,
+                              "iconFontName": "image",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-tertiary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "1RrBK",
+                              "name": "diffImgText",
+                              "fill": "$--text-tertiary",
+                              "content": "差分画像がここに表示されます",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Qz2e7",
+                          "name": "Diff Stats",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "1divD",
+                              "name": "stat1",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "OGbHx",
+                                  "name": "stat1Dot",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$--error",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "bh7Tz",
+                                  "name": "stat1Text",
+                                  "fill": "$--text-secondary",
+                                  "content": "変更: 12箇所",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nj6wr",
+                              "name": "stat2",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "AH7Th",
+                                  "name": "stat2Dot",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$--warning",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wAyL1",
+                                  "name": "stat2Text",
+                                  "fill": "$--text-secondary",
+                                  "content": "類似度: 87.3%",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zHWMl",
+                              "name": "stat3",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "zMHqv",
+                                  "name": "stat3Dot",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$--success",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "I2soa",
+                                  "name": "stat3Text",
+                                  "fill": "$--text-secondary",
+                                  "content": "一致: 92.1%",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3FDsn",
+                  "name": "AI Analysis Card",
+                  "clip": true,
+                  "width": "fill_container",
+                  "cornerRadius": "$--radius-lg",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MxnxL",
+                      "name": "AI Header",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--accent-light",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "PXrIk",
+                          "name": "aiIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "sparkles",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xbhVf",
+                          "name": "aiTitle",
+                          "fill": "$--accent",
+                          "content": "AI分析レポート",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fNBW2",
+                          "name": "aiSpacer",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JugsU",
+                          "name": "aiBadge",
+                          "fill": "$--accent",
+                          "cornerRadius": 100,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MKR1z",
+                              "name": "aiBadgeText",
+                              "fill": "$--text-on-accent",
+                              "content": "GPT-4o",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "r3EOI",
+                      "name": "AI Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "1vEcW",
+                          "name": "aiSummary",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CTeBJ",
+                              "name": "aiSummaryLabel",
+                              "fill": "$--text-tertiary",
+                              "content": "概要",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "NnhCF",
+                              "name": "aiSummaryText",
+                              "fill": "$--text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "2つの画像の間に12箇所の有意な差異が検出されました。主にヘッダー領域とフッターのテキスト変更が確認されています。",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4oh14",
+                          "name": "findingsSection",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RDrgY",
+                              "name": "findingsLabel",
+                              "fill": "$--text-tertiary",
+                              "content": "検出された差異",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "frame",
+                              "id": "M5O1z",
+                              "name": "finding1",
+                              "width": "fill_container",
+                              "fill": "$--bg-surface",
+                              "cornerRadius": "$--radius-sm",
+                              "gap": 12,
+                              "padding": 14,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "bkpQz",
+                                  "name": "f1NumFrame",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$--error",
+                                  "cornerRadius": 12,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "I7Jfy",
+                                      "name": "f1Num",
+                                      "fill": "$--text-on-accent",
+                                      "content": "1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "mvNfx",
+                                  "name": "f1Content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "4gWrd",
+                                      "name": "f1Title",
+                                      "fill": "$--text-primary",
+                                      "content": "ヘッダーロゴの変更",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "vZe4Z",
+                                      "name": "f1Desc",
+                                      "fill": "$--text-secondary",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "左上のロゴ画像が差し替えられています。サイズも120×40pxから150×45pxに変更。",
+                                      "lineHeight": 1.5,
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "piFwn",
+                              "name": "finding2",
+                              "width": "fill_container",
+                              "fill": "$--bg-surface",
+                              "cornerRadius": "$--radius-sm",
+                              "gap": 12,
+                              "padding": 14,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "VOumk",
+                                  "name": "f2NumFrame",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$--warning",
+                                  "cornerRadius": 12,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "kxugv",
+                                      "name": "f2Num",
+                                      "fill": "$--text-on-accent",
+                                      "content": "2",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "p39cS",
+                                  "name": "f2Content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "JM5dY",
+                                      "name": "f2Title",
+                                      "fill": "$--text-primary",
+                                      "content": "ナビゲーションテキスト",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "5eFHY",
+                                      "name": "f2Desc",
+                                      "fill": "$--text-secondary",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "メニュー項目の文言が3箇所変更。「サービス」→「プロダクト」等のリネーム。",
+                                      "lineHeight": 1.5,
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MNfQ4",
+                              "name": "finding3",
+                              "width": "fill_container",
+                              "fill": "$--bg-surface",
+                              "cornerRadius": "$--radius-sm",
+                              "gap": 12,
+                              "padding": 14,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "TGy0g",
+                                  "name": "f3NumFrame",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$--accent",
+                                  "cornerRadius": 12,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ZLg8l",
+                                      "name": "f3Num",
+                                      "fill": "$--text-on-accent",
+                                      "content": "3",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "mj9xT",
+                                  "name": "f3Content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "XpPOh",
+                                      "name": "f3Title",
+                                      "fill": "$--text-primary",
+                                      "content": "フッター情報の更新",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "nPKym",
+                                      "name": "f3Desc",
+                                      "fill": "$--text-secondary",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "著作権表示の年号が2024→2025に更新。連絡先メールアドレスも変更されています。",
+                                      "lineHeight": 1.5,
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n6Jau",
+                          "name": "aiActions",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "xbW0V",
+                              "name": "exportBtn",
+                              "height": 36,
+                              "cornerRadius": "$--radius-sm",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": 1.5,
+                                "fill": "$--border"
+                              },
+                              "gap": 6,
+                              "padding": [
+                                0,
+                                16
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "aeLYV",
+                                  "name": "exportIcon",
+                                  "width": 14,
+                                  "height": 14,
+                                  "iconFontName": "download",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-secondary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xyjgM",
+                                  "name": "exportText",
+                                  "fill": "$--text-secondary",
+                                  "content": "レポート出力",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "C2agC",
+                              "name": "copyBtn",
+                              "height": 36,
+                              "cornerRadius": "$--radius-sm",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": 1.5,
+                                "fill": "$--border"
+                              },
+                              "gap": 6,
+                              "padding": [
+                                0,
+                                16
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "X6kll",
+                                  "name": "copyIcon",
+                                  "width": 14,
+                                  "height": 14,
+                                  "iconFontName": "copy",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-secondary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Hmp2k",
+                                  "name": "copyText",
+                                  "fill": "$--text-secondary",
+                                  "content": "コピー",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "--accent": {
+      "type": "color",
+      "value": "#2563EB"
+    },
+    "--accent-light": {
+      "type": "color",
+      "value": "#EFF6FF"
+    },
+    "--bg": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--bg-highlight": {
+      "type": "color",
+      "value": "#EFF6FF"
+    },
+    "--bg-surface": {
+      "type": "color",
+      "value": "#FAFAFA"
+    },
+    "--border": {
+      "type": "color",
+      "value": "#E4E4E7"
+    },
+    "--border-light": {
+      "type": "color",
+      "value": "#F4F4F5"
+    },
+    "--error": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "--font": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "--radius-lg": {
+      "type": "number",
+      "value": 16
+    },
+    "--radius-md": {
+      "type": "number",
+      "value": 12
+    },
+    "--radius-sm": {
+      "type": "number",
+      "value": 8
+    },
+    "--success": {
+      "type": "color",
+      "value": "#16A34A"
+    },
+    "--text-on-accent": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--text-primary": {
+      "type": "color",
+      "value": "#18181B"
+    },
+    "--text-secondary": {
+      "type": "color",
+      "value": "#71717A"
+    },
+    "--text-tertiary": {
+      "type": "color",
+      "value": "#A1A1AA"
+    },
+    "--warning": {
+      "type": "color",
+      "value": "#F59E0B"
+    }
+  }
+}
